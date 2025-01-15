@@ -5,3 +5,6 @@ Les **établissements** _(notion de "**sites**" pertinente ?)_ proposent différ
 Les BCC sont constituées d'**éléments constitutifs**. Un élément constitutif peut être un **enseignement**, une **activité de mise en situation (AMS)** ou autre chose (portfolio, stage, apprentissage,...). Les BCC temporels sont constitués d'**unités d’enseignement (UE)**, qui elles-mêmes sont constituées d'éléments constitutifs.
 
 Lorsqu'une formation est modifiée dans Pegase, une nouvelle **version de formation** doit être créée. On peut faire des modifications de cette version dans le référentiel des formations (par exemple changer le nom d'une AMS, changer le volume horaire d'un enseignement,..), et dans ce cas-là une nouvelle **variation de formation** doit être créée.
+
+## Les enseignements
+Les enseignements sont définis pour une **période** (généralement un semestre mais pas obligatoirement).
